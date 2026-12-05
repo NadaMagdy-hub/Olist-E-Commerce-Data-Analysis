@@ -1,0 +1,2 @@
+#تحليل نمو المبيعات والطلبات الشهري (Monthly Revenue & Orders Trend)
+select date_format(o.order_purchase_timestamp, '%Y-%m') AS Ym, count(distinct O.order_id) AS orders_count, round(SUM(P.Payment_value),2) AS revenue from orders o join order_payments p on o.order_id =p.order_id where o.order_status ='delivered' group by Ym order by Ym ;
