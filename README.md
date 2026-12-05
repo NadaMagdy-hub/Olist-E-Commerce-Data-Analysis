@@ -6,4 +6,4 @@ This repository contains the data cleaning, SQL transformation, and exploratory 
 
     sql_queries/: Contains SQL scripts for database querying and modeling.
 
-    dashboard/: (Coming Soon) Power BI interactive dashboard
+    dashboard/: Power BI interactive dashboard
